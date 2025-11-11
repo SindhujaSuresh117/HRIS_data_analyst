@@ -6,7 +6,7 @@ Data Analytics and ETL Automation – Vosyn Canada Inc
 
 Overview
 
-This project demonstrates my work as a Data Engineer / Data Scientist at Vosyn, where I designed and automated data pipelines, performed advanced data analytics, and developed insights for decision-making using Python, PySpark, and Power BI.
+This project demonstrates my work as a Data Engineer / Data Scientist at Vosyn, where I designed and automated data pipelines, performed advanced data analytics, and developed insights for decision-making using Pyspark in Databrick notebook
 
 The project showcases real-world data processing workflows, machine learning analytics, and visual storytelling through dashboards and notebooks.
 
@@ -20,7 +20,7 @@ Build and evaluated the code  for predictive insights.
 
 Visualized results using databricks and Python-based visualizations.
 
-Deliver actionable insights that support business or healthcare decision-making.
+Deliver actionable insights that support business decision-making.
 
 Key Highlights
 
@@ -32,4 +32,3 @@ Developed predictive analytics models for trend and pattern recognition.
 
 Created interactive dashboards and visualizations for management reporting.
 
-Optimized data pipeline performance through partitioning, caching, and indexing strategies.
